@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Second Brain Semantic Map</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div id="scene"></div>
+
+  <div id="topbar" class="chrome">
+    <div class="title">TOPOLOGIES OF IDEAS</div>
+    <button id="reanalyze" class="btn">RE-ANALYZE</button>
+    <div class="modes">
+      <button class="mode" data-layout="centralized">CENTRALIZED</button>
+      <button class="mode" data-layout="decentralized">DECENTRALIZED</button>
+      <button class="mode active" data-layout="distributed">DISTRIBUTED</button>
+    </div>
+    <div id="subtitle">UMAP 3D — SEMANTIC SIMILARITY DRIVES PROXIMITY</div>
+    <input id="search" placeholder="Search notes..." />
+  </div>
+
+  <div id="leftPanel" class="chrome side">
+    <div id="stats"></div>
+    <div class="controls">
+      <label><input type="checkbox" id="toggleEdges" checked> edges</label>
+      <label><input type="checkbox" id="toggleMst"> MST only</label>
+      <label><input type="checkbox" id="toggleLabels"> labels</label>
+      <label>similarity <input type="range" id="sim" min="0" max="1" step="0.01" value="0.28"></label>
+    </div>
+    <div id="legend"></div>
+  </div>
+
+  <div id="panel" class="chrome side"></div>
+
+  <script src="assets/vendor/three.min.js"></script>
+  <script src="assets/vendor/OrbitControls.js"></script>
+  <script src="assets/vendor/CSS2DRenderer.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

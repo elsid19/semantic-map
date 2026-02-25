@@ -1,0 +1,4 @@
+69c44c72d051f3f018d9ec9e001ca115da5b89ec  assets/app.js
+c9e3994a0f2385d996e1bb2c645b454049bc6c36  assets/styles.css
+ca8c53434a1ce7dd3199348c3201665b26185ffc  viewer.html
+1546bd6c5be042cb0616af0272afddc8ef13d96c  config.json

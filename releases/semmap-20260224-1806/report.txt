@@ -1,0 +1,10 @@
+vault_path: /Users/elsid/Library/Mobile Documents/iCloud~md~obsidian/Documents/Second Brain
+embedding_model: text-embedding-3-large
+similarity_threshold: 0.28
+note_count: 74
+cluster_count: 9
+edge_count: 391
+openai_embeddings_used: True
+openai_edge_labels_used: True
+estimated_openai_label_cost_usd: 0.0
+generated_at: 2026-02-24T15:37:43
